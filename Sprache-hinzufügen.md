@@ -1,5 +1,3 @@
-# Sprache hinzufügen
-
 Wir fügen eine Sprache am Beispiel Französisch hinzu:
 
 ## 1. Auf allen Unterseiten Button einfügen
