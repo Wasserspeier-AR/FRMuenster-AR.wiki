@@ -1,0 +1,3 @@
+- bsp französisch
+- buttons überall einfügen
+- locales datei duplizieren und übersetzungen austauschen
