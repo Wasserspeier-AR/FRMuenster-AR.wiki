@@ -1,1 +1,9 @@
-Welcome to the FRMuenster-AR wiki!
+## Inhaltsverzeichnis
+
+## Begriffsklärung
+
+|Begriff|Bedeutung|
+|-|-|
+|Marker||
+|Target||
+|Master-Datei||
