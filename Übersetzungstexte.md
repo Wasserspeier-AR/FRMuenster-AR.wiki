@@ -49,4 +49,4 @@ Der Code dürfte jetzt in etwa so aussehen:
 > `src/locales/`
 
 1. Dupliziere eine der existierenden Sprachdateien (`de.json`, `en.json`) und nenne sie um in `fr.json`
-2. Bearbeite die Datei (beachte dabei die [Sonderzeichen](##Bearbeiten))
+2. Bearbeite die Datei (beachte dabei die [Sonderzeichen](#Bearbeiten))
