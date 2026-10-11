@@ -2,7 +2,12 @@ Das Projekt folgt der Struktur eines klassischen Vite-Projekts.
 
 ```sh
 .
-├── .master         # Originale Dateien
+├── .master          # Originale Master-Dateien
+│   ├── assets
+│   │   ├── content
+│   │   └── logos
+│   ├── markers      # Marker-Fotos, die für die Targetdateien verwendet wurden
+│   └── models       # Originale (unoptimierte) 3D-Dateien
 ├── app.html
 ├── impressum.html
 ├── index.html
