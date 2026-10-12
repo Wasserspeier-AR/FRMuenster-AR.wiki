@@ -50,3 +50,13 @@ Der Code dürfte jetzt in etwa so aussehen:
 
 1. Dupliziere eine der existierenden Sprachdateien (`de.json`, `en.json`) und nenne sie um in `fr.json`
 2. Bearbeite die Datei (beachte dabei die [Sonderzeichen](#Bearbeiten))
+
+### 3. Referenz in Sprachskript hinzufügen
+
+> `src/i18n.js`
+
+Ganz oben import hinzufügen:
+
+```js
+import fr from "./locales/fr.json";
+```
