@@ -28,11 +28,20 @@ osm_attribution = "..."  # Attribution für `osm_basemap`
 
 *Siehe [[Targets]]
 
-## Allgemeine Konfiguration
+## Konfiguration der einzelnen Targets
 
 > `targetlist.toml`
 
+> [!IMPORTANT]
+> Die Reihenfolge der Targets ist wichtig. Bei Hinzufügen neuer Targets, füge diese unten an.
+
 ```toml
-[hierbeispiel]
-bla # was ist das
+[[target]]
+model = "00_unicorn.glb"           # Name des 3D-Modells
+content_image = "00_Einhorn.avif"  # Name des Bildes im Info-Popup
+coordinates = [47.99538, 7.85242]  # Koordinaten des Wasserspeiers auf der Karte
+enabled = true                     # Ob das Target erreichbar ist. Wenn nicht, setze auf `false`.
+
+[[target]]
+# ...
 ```
