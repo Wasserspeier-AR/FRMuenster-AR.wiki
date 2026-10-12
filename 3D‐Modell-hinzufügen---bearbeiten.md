@@ -1,2 +1,0 @@
-- welche schritte
-- Größe
