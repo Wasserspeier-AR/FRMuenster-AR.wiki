@@ -13,6 +13,7 @@ Das Projekt folgt der Struktur eines klassischen Vite-Projekts.
 ├── index.html
 ├── NOTICE.md       # Lizenzen verwendeter Drittprojekte
 ├── README.md
+├── README_en.md
 ├── public                           
 │   ├── models      # 3D-Modelle
 │   ├── targets
