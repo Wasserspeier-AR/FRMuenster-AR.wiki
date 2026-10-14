@@ -9,11 +9,23 @@ Sie sind im [TOML](https://toml.io/en/#:~:text=Quick%20Tour)-Format.
 > `config.toml`
 
 ```toml
+# Allgemeine Target-Einstellungen
 [targets]
-src = "targets/0-17_2mpt.mind"  # Target-Datei für MindAR. In diesem Fall Targets 0-17 á 2 Marker -> 18*2=36 Targets
-markers_per_target = 2          # Muss `src` entsprechen
-variant_scales = [1, 0.7]       # Skalen für die verschiedenen Marker-Bilder*
-model_path = "models/"          # Pfad zu den Modellen
+file = "targets/0-17_2mpt.mind"  # Target-Datei für MindAR. In diesem Fall Targets 0-17 á 2 Marker -> 18*2=36 Targets
+markers_per_target = 2           # Muss `src` entsprechen
+scales = [1, 0.7]                # Skalen für die verschiedenen Marker-Bilder*
+
+# MindAR-Einstellungen siehe https://hiukim.github.io/mind-ar-js-doc/quick-start/tracking-config
+[scene]
+filter_minCF = 0.001
+filter_beta = 1000
+warmup_tolerance = 5
+
+# Einstellungen für nachträgliches AR-Smoothing
+[smoothing]
+enabled = true  # true / false
+rate_min = 2    # Bewegung, wenn Kamera fast still. Niedriger ist ruhiger
+rate_max = 60   # Bewegung bei starker Kameraschwankung -> Schwenk
 
 [map]
 center = [47.995437, 7.85285]                                   # Kartenzentrum in Koordinaten
