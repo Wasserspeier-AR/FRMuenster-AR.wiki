@@ -1,5 +1,3 @@
-## Inhaltsverzeichnis
-
 ## Begriffsklärung
 
 |Begriff|Bedeutung|
