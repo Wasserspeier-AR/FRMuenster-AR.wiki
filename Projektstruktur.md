@@ -15,7 +15,7 @@ Das Projekt folgt der Struktur eines klassischen Vite-Projekts.
 ├── LICENSE-assets
 ├── NOTICE.md
 ├── README.md
-├── README_en.md
+├── README-en.md
 ├── public                           
 │   ├── models      # 3D-Modelle
 │   ├── targets
