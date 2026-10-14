@@ -2,16 +2,18 @@ Das Projekt folgt der Struktur eines klassischen Vite-Projekts.
 
 ```sh
 .
-├── .master          # Originale Master-Dateien
+├── .master          # Originale (unoptimierte) Master-Dateien
 │   ├── assets
 │   │   ├── content
 │   │   └── logos
-│   ├── markers      # Marker-Fotos, die für die Targetdateien verwendet wurden
-│   └── models       # Originale (unoptimierte) 3D-Dateien
+│   ├── markers      # Marker-Fotos, die für die Target-Dateien verwendet wurden
+│   └── models       # Originale 3D-Dateien
 ├── app.html
 ├── impressum.html
 ├── index.html
-├── NOTICE.md       # Lizenzen verwendeter Drittprojekte
+├── LICENSE
+├── LICENSE-assets
+├── NOTICE.md
 ├── README.md
 ├── README_en.md
 ├── public                           
@@ -25,7 +27,8 @@ Das Projekt folgt der Struktur eines klassischen Vite-Projekts.
 │   │   ├── config.toml      # Allgemeine Konfiguration
 │   │   ├── targetlist.toml  # Konfiguration der Targets
 │   │   ├── config.js        # Konfigurationsverarbeitung
-│   │   ├── controls.js      # Gesture-Controls
+│   │   ├── controls.js      # Control- und Pause-Logik
+│   │   ├── gestures.js      # Gesture-Controls
 │   │   ├── main.js
 │   │   ├── map.js           # Leaflet-Karte
 │   │   ├── scene.js         # Szenenaufbau
