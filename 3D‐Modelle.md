@@ -60,6 +60,10 @@ Oben rechts beim Gimbal auf das `Z` klicken. Die Kamera ist jetzt in Draufsicht.
 2. `A`, um alle auszufwählen; `Masche` > `Aufräumen` > `Zusammenführen nach Entfernung`
 3. `Masche` > `Aufräumen` > `Entfernung begrenzen`; Dieser Schritt ist einer der Mächtigsten und kann mehrfach wiederholt werden, solange sich die Form nicht zu sehr verändert. Empfehlung: 1-3 Mal je nach Modell.
 4. `A`, um alle auszufwählen; `Umschalt+N`
+5. Falls alle Stricke reißen und die Datei deutlich zu groß ist, kann man versuchen: `Masche` > `Aufräumen` > `Decimate Geometry` und dann unten links im `Decimate Geometry`-Popup vorsichtig die Ratio runterdrehen. Das ist aber ziemlich destruktiv.
+
+> [!NOTE]
+> Durchschnittlich sind die Dateien optimiert 1-3MB, es gibt aber Ausreißer die deutlich drunter oder deutlich drüber liegen können. In jedem Fall ist mit einer Reduzierung von 1/3-2/3 im Vergleich zum Original zu rechnen.
 
 <img height="550" alt="image" src="https://github.com/user-attachments/assets/59128fbf-127e-40a0-92fa-b40c035c4242" />
 
