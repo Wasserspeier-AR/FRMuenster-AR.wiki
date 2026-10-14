@@ -65,7 +65,7 @@ Oben rechts beim Gimbal auf das `Z` klicken. Die Kamera ist jetzt in Draufsicht.
 
 ### 5. Datei abspeichern
 
-Oben links -> Datei > Speichern unter
+Oben links -> Datei > Exportieren > glTF 2.0 -> Ort auswählen -> Export glTF 2.0 (mit Format `glTF Binary (.glb)`)
 
 > [!IMPORTANT]
-> Speichere die optimierte Version nicht als Master-Datei ab (also unter `.master/models/`! Sie gehört in `src/assets/models/`.
+> Speichere die optimierte Version nicht als Master-Datei ab (also unter `.master/models/`! Sie gehört in `public/models/`.
