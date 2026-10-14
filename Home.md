@@ -4,6 +4,6 @@
 
 |Begriff|Bedeutung|
 |-|-|
-|Marker||
-|Target||
-|Master-Datei||
+|Marker|visuelles Muster zum Tracken, hier: Bilder der Wandstücke|
+|Target|i.e.S. kodiertes Muster (in der Target-Datei); i.w.S. Wasserspeier|
+|Master-Datei|originale, unoptimierte Datei|
