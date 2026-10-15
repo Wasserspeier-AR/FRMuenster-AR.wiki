@@ -56,11 +56,11 @@ Oben rechts beim Gimbal auf das `Z` klicken. Die Kamera ist jetzt in Draufsicht.
 > [!TIP]
 > Immer wenn das Modell schwarz wird, ist es nicht mehr ausgewählt. Drücke `A`, um alles wieder auszuwählen.
 
-1. `Masche` > `Aufräumen` > Delete Loose
+1. `Masche` > `Aufräumen` > `Delete Loose`
 2. `A`, um alle auszufwählen; `Masche` > `Aufräumen` > `Zusammenführen nach Entfernung`
 3. `Masche` > `Aufräumen` > `Entfernung begrenzen`; Dieser Schritt ist einer der Mächtigsten und kann mehrfach wiederholt werden, solange sich die Form nicht zu sehr verändert. Empfehlung: 1-3 Mal je nach Modell.
 4. `A`, um alle auszufwählen; `Umschalt+N`
-5. Falls alle Stricke reißen und die Datei deutlich zu groß ist, kann man versuchen: `Masche` > `Aufräumen` > `Decimate Geometry` und dann unten links im `Decimate Geometry`-Popup vorsichtig die Ratio runterdrehen. Das ist aber ziemlich destruktiv.
+5. Falls alle Stricke reißen und die Datei deutlich zu groß ist, kann man versuchen: `Masche` > `Aufräumen` > `Decimate Geometry` und dann unten links im `Decimate Geometry`-Popup vorsichtig die Ratio runterdrehen. Das ist aber ziemlich destruktiv und nur mit Bedacht zu verwenden. Immer einen Vorher-Nachher-Vergleich mit dem Original machen.
 
 > [!NOTE]
 > Durchschnittlich sind die Dateien optimiert 1-3MB, es gibt aber Ausreißer die deutlich drunter oder deutlich drüber liegen können. In jedem Fall ist mit einer Reduzierung von 1/3-2/3 im Vergleich zum Original zu rechnen.
