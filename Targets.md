@@ -40,6 +40,10 @@ Bei solchen Multitargets müssen Varianten beim Kompilieren zusammen gruppiert e
 4. Exportiere als: **JPEG (`.jpg`)** und **AVIF (`.avif`)**
 5. Speichere beide Versionen unter `src/assets/markers`
 
+### Modell hinzufügen / bearbeiten
+
+Siehe [[3D-Modelle]].
+
 ### Konfiguration anpassen
 
 > `src/app/`
