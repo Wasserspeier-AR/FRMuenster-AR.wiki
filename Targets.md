@@ -42,7 +42,7 @@ Bei solchen Multitargets müssen Varianten beim Kompilieren zusammen gruppiert e
 
 ### Modell hinzufügen / bearbeiten
 
-Siehe [[3D-Modelle]].
+Siehe [[3D‐Modelle]].
 
 ### Konfiguration anpassen
 
