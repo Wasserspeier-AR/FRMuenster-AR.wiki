@@ -36,7 +36,8 @@ Das Projekt folgt der Struktur eines klassischen Vite-Projekts.
 │   │   └── style.css
 │   ├── assets
 │   │   ├── content
-│   │   └── logos
+│   │   ├── logos
+│   │   └── manual
 │   ├── i18n.js      # Übersetzungsskript
 │   ├── locales
 │   │   ├── de.json  # Deutsche Übersetzung
